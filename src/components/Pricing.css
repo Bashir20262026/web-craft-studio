@@ -1,0 +1,248 @@
+
+.pricing {
+  background: var(--bg-light);
+  padding: 110px 0;
+}
+
+.pricing-head {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 65px;
+}
+
+.pricing-head h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--slate);
+  margin: 14px 0;
+  letter-spacing: -1px;
+}
+
+.pricing-head p {
+  color: var(--text-soft);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border-radius: 20px;
+  padding: 42px 30px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  overflow: hidden;
+}
+
+.plan-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--teal);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--teal);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.12);
+}
+
+.plan-card:hover::before {
+  transform: scaleX(1);
+}
+
+.plan-card h3 {
+  font-size: 1.5rem;
+  font-weight: 750;
+  color: var(--slate);
+}
+
+.plan-note {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 9px 0 24px;
+}
+
+.plan-price {
+  font-family: "Sora", sans-serif;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: var(--teal);
+  margin-bottom: 28px;
+  letter-spacing: -2px;
+}
+
+.plan-card ul {
+  flex: 1;
+  margin-bottom: 32px;
+}
+
+.plan-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 0;
+  color: var(--text);
+  border-bottom: 1px solid #e9eef5;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.plan-card li span {
+  color: var(--teal);
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.plan-btn {
+  display: block;
+  text-align: center;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  border: 2px solid var(--teal);
+  color: var(--teal);
+  background: transparent;
+  transition: all 0.25s ease;
+}
+
+.plan-btn:hover {
+  background: var(--teal);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.2);
+}
+
+.plan-card.popular {
+  background: var(--slate);
+  padding: 50px 30px;
+  border: 2px solid var(--teal);
+  box-shadow: 0 22px 50px rgba(15, 23, 42, 0.2);
+  transform: translateY(-10px);
+}
+
+.plan-card.popular::before {
+  transform: scaleX(1);
+}
+
+.plan-card.popular:hover {
+  transform: translateY(-16px);
+}
+
+.plan-card.popular h3 {
+  color: var(--white);
+}
+
+.plan-card.popular .plan-note {
+  color: #cbd5e1;
+}
+
+.plan-card.popular .plan-price {
+  color: #2dd4bf;
+}
+
+.plan-card.popular li {
+  color: #e2e8f0;
+  border-bottom-color: #334155;
+}
+
+.plan-card.popular li span {
+  color: #2dd4bf;
+}
+
+.plan-card.popular .plan-btn {
+  background: var(--teal);
+  color: var(--white);
+  border-color: var(--teal);
+}
+
+.plan-card.popular .plan-btn:hover {
+  background: #0f766e;
+  border-color: #0f766e;
+}
+
+.plan-badge {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: var(--gold);
+  color: var(--slate);
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 8px 15px;
+  border-radius: 50px;
+}
+
+@media (max-width: 960px) {
+  .pricing {
+    padding: 80px 0;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 460px;
+    margin: 0 auto;
+    gap: 35px;
+  }
+
+  .plan-card.popular {
+    transform: none;
+  }
+
+  .plan-card.popular:hover {
+    transform: translateY(-8px);
+  }
+
+  .pricing-head h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing {
+    padding: 65px 0;
+  }
+
+  .pricing-head {
+    margin-bottom: 45px;
+  }
+
+  .pricing-head h2 {
+    font-size: 1.8rem;
+  }
+
+  .plan-card,
+  .plan-card.popular {
+    padding: 35px 22px;
+  }
+
+  .plan-price {
+    font-size: 2.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan-card,
+  .plan-card::before,
+  .plan-btn {
+    transition: none;
+  }
+}

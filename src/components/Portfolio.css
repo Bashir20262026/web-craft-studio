@@ -1,0 +1,180 @@
+
+.portfolio {
+  background: var(--white);
+  padding: 100px 0;
+}
+
+.portfolio-head {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 56px;
+}
+
+.portfolio-head h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--slate);
+  margin-bottom: 14px;
+}
+
+.portfolio-head p {
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.project-card {
+  position: relative;
+  background: var(--white);
+  border-radius: 18px;
+  padding: 34px 30px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+  transition: all 0.35s ease;
+  overflow: hidden;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 4px;
+  background: var(--teal);
+  transition: width 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-9px);
+  border-color: rgba(13, 148, 136, 0.45);
+  box-shadow: 0 18px 38px rgba(15, 23, 42, 0.12);
+}
+
+.project-card:hover::before {
+  width: 100%;
+}
+
+.project-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-size: 2rem;
+  margin-bottom: 22px;
+  transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-icon {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+.project-icon.c1 {
+  background: linear-gradient(135deg, #0d9488, #0f172a);
+}
+
+.project-icon.c2 {
+  background: linear-gradient(135deg, #2dd4bf, #0f766e);
+}
+
+.project-icon.c3 {
+  background: linear-gradient(135deg, #f59e0b, #b45309);
+}
+
+.project-icon.c4 {
+  background: linear-gradient(135deg, #475569, #0f172a);
+}
+
+.project-icon.c5 {
+  background: linear-gradient(135deg, #14b8a6, #115e59);
+}
+
+.project-icon.c6 {
+  background: linear-gradient(135deg, #64748b, #0d9488);
+}
+
+.project-category {
+  display: block;
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.project-card h3 {
+  color: var(--slate);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.project-card > p {
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-tags span {
+  background: #f1f5f9;
+  color: var(--slate);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+}
+
+.project-card:hover .project-tags span {
+  background: rgba(13, 148, 136, 0.1);
+  color: #0f766e;
+}
+
+@media (max-width: 1060px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .portfolio {
+    padding: 70px 0;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .portfolio-head h2 {
+    font-size: 1.9rem;
+  }
+
+  .project-card {
+    padding: 28px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .project-icon,
+  .project-tags span,
+  .project-card::before {
+    transition: none;
+  }
+}

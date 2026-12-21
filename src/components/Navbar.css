@@ -1,0 +1,129 @@
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.logo {
+  font-family: "Sora", sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--white);
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: translateY(-2px);
+}
+
+.logo span {
+  color: var(--teal);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-links a {
+  position: relative;
+  color: #cbd5e1;
+  font-weight: 500;
+  font-size: 0.94rem;
+  padding: 10px 13px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:not(.nav-cta):hover {
+  color: var(--white);
+  background: rgba(13, 148, 136, 0.14);
+  transform: translateY(-2px);
+}
+
+.nav-links .nav-cta {
+  background: var(--teal);
+  color: var(--white);
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(13, 148, 136, 0.25);
+  transition: all 0.3s ease;
+}
+
+.nav-links .nav-cta:hover {
+  background: #0f766e;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(13, 148, 136, 0.35);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.menu-btn:hover {
+  color: var(--teal);
+}
+
+@media (max-width: 860px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--slate);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px 24px 26px;
+    gap: 8px;
+    display: none;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    text-align: center;
+    padding: 13px;
+  }
+
+  .nav-links .nav-cta {
+    margin-top: 8px;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar *,
+  .navbar *::before,
+  .navbar *::after {
+    transition: none !important;
+    transform: none !important;
+  }
+}
