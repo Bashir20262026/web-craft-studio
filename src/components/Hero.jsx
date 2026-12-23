@@ -26,9 +26,10 @@ function Hero() {
       >
         <div className="hero-text" style={{ maxWidth: "620px" }}>
           <span className="hero-badge">Web Design & Development Agency</span>
-          <h1>
-            We Craft Websites That <span>Grow Your Business</span>
-          </h1>
+         <h1>
+  Professional Web Design Agency for
+  <span> Growing Businesses</span>
+</h1>
           <p>
             Web Craft Studio builds fast, modern and beautiful websites that
             turn visitors into customers. From design to launch, we take care
