@@ -56,7 +56,7 @@ function Footer() {
         <div className="footer-col">
           <h4>Contact</h4>
           <ul>
-            <li>info@webcraftstudio.com</li>
+          
             <li>0323 9014889</li>
             <li>Multan, Punjab, Pakistan</li>
           </ul>
