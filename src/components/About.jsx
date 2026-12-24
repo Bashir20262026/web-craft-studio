@@ -1,5 +1,5 @@
 import "./About.css";
-import aboutImg from "../assets/about.png";
+import aboutImg from "../assets/web-craft-studio-about.webp";
 
 const points = [
   "Modern & Clean Design",
