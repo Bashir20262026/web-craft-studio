@@ -1,5 +1,5 @@
 import "./Hero.css";
-import heroImg from "../assets/home.png";
+import heroImg from "../assets/home-optimized-50kb.webp";
 
 const stats = [
   { number: "150+", label: "Projects Completed" },
@@ -26,7 +26,7 @@ function Hero() {
       >
         <div className="hero-text" style={{ maxWidth: "620px" }}>
           <span className="hero-badge">Web Design & Development Agency</span>
-         <h1>
+   <h1>
   Professional Web Design Agency for
   <span> Growing Businesses</span>
 </h1>
