@@ -5,7 +5,8 @@
 }
 
 .why .section-label {
- color: #FFFFFF;
+  color: #FFFFFF !important;
+  background-color: #0F172A;
 }
 
 .why-head {
