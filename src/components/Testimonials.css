@@ -19,7 +19,7 @@
 }
 
 .testimonials-head p {
-  color: var(--text-soft);
+  color: #475569;
   font-size: 1rem;
   line-height: 1.8;
 }
@@ -95,7 +95,7 @@
 }
 
 .review-person span {
-  color: var(--text-soft);
+  color: #475569;
   font-size: 0.85rem;
 }
 
