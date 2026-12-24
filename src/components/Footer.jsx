@@ -1,3 +1,4 @@
+
 import "./Footer.css";
 
 const quickLinks = [
@@ -32,7 +33,7 @@ function Footer() {
         </div>
 
         <div className="footer-col">
-          <h4>Quick Links</h4>
+          <p className="footer-heading">Quick Links</p>
           <ul>
             {quickLinks.map((link) => (
               <li key={link.name}>
@@ -43,7 +44,7 @@ function Footer() {
         </div>
 
         <div className="footer-col">
-          <h4>Services</h4>
+          <p className="footer-heading">Services</p>
           <ul>
             {serviceLinks.map((name) => (
               <li key={name}>
@@ -54,9 +55,8 @@ function Footer() {
         </div>
 
         <div className="footer-col">
-          <h4>Contact</h4>
+          <p className="footer-heading">Contact</p>
           <ul>
-          
             <li>0323 9014889</li>
             <li>Multan, Punjab, Pakistan</li>
           </ul>
