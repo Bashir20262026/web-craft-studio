@@ -118,8 +118,8 @@
   padding: 15px 20px;
   border-radius: 10px;
   font-weight: 700;
-  border: 2px solid var(--teal);
-  color: var(--teal);
+  border: 2px solid #0F766E;
+  color: #0F766E;
   background: transparent;
   transition: all 0.25s ease;
 }
@@ -169,9 +169,9 @@
 }
 
 .plan-card.popular .plan-btn {
-  background: var(--teal);
-  color: var(--white);
-  border-color: var(--teal);
+  background: #0F766E;
+  color: #FFFFFF;
+  border-color: #0F766E;
 }
 
 .plan-card.popular .plan-btn:hover {
