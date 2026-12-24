@@ -18,7 +18,7 @@
 }
 
 .portfolio-head p {
-  color: var(--text-soft);
+ color: #475569;
   line-height: 1.7;
 }
 
@@ -118,7 +118,7 @@
 }
 
 .project-card > p {
-  color: var(--text-soft);
+  color: #475569;
   font-size: 0.95rem;
   line-height: 1.7;
   margin-bottom: 22px;
