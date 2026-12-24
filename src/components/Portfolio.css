@@ -18,7 +18,7 @@
 }
 
 .portfolio-head p {
- color: #475569;
+  color: #475569;
   line-height: 1.7;
 }
 
@@ -102,7 +102,7 @@
 
 .project-category {
   display: block;
-  color: var(--teal);
+  color: #0F766E;
   font-weight: 700;
   font-size: 0.8rem;
   letter-spacing: 1px;
