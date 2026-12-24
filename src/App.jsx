@@ -1,3 +1,4 @@
+
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -14,14 +15,16 @@ function App() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <About />
-      <Services />
-      <Portfolio />
-      <Pricing />
-      <WhyChooseUs />
-      <Testimonials />
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <Services />
+        <Portfolio />
+        <Pricing />
+        <WhyChooseUs />
+        <Testimonials />
+        <Contact />
+      </main>
       <Footer />
       <WhatsAppButton />
     </>
