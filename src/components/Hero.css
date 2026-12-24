@@ -100,7 +100,7 @@
   flex-wrap: wrap;
 }
 
-.hero-stats h3 {
+.hero-stats .hero-stat-number {
   font-size: 1.8rem;
   color: var(--white);
 }
