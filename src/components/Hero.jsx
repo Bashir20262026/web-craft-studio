@@ -48,7 +48,7 @@ function Hero() {
           <div className="hero-stats">
             {stats.map((item) => (
               <div key={item.label}>
-                <h3>{item.number}</h3>
+               <p className="hero-stat-number">{item.number}</p>
                 <p>{item.label}</p>
               </div>
             ))}
