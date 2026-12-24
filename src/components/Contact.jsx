@@ -80,6 +80,7 @@ function Contact() {
                   <input
                     type="text"
                     name="name"
+                    aria-label="Your Name"
                     placeholder="Your Name"
                     value={form.name}
                     onChange={handleChange}
@@ -91,12 +92,14 @@ function Contact() {
                   <input
                     type="tel"
                     name="phone"
+                    aria-label="Phone Number"
                     placeholder="Phone Number"
                     value={form.phone}
                     onChange={handleChange}
                   />
                   <select
                     name="service"
+                    aria-label="Select a Service"
                     value={form.service}
                     onChange={handleChange}
                   >
@@ -116,6 +119,7 @@ function Contact() {
                 <textarea
                   rows="5"
                   name="message"
+                  aria-label="Project Message"
                   placeholder="Tell us about your project"
                   value={form.message}
                   onChange={handleChange}
