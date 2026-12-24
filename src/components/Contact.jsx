@@ -58,7 +58,7 @@ function Contact() {
               <div className="info-card" key={item.title}>
                 <div className="info-icon">{item.icon}</div>
                 <div>
-                  <h4>{item.title}</h4>
+                 <h3>{item.title}</h3>
                   <p>{item.text}</p>
                 </div>
               </div>
