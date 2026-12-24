@@ -43,7 +43,7 @@ function Testimonials() {
               <div className="review-person">
                 <div className="avatar">{item.initials}</div>
                 <div>
-                  <h4>{item.name}</h4>
+                 <h3>{item.name}</h3>
                   <span>{item.role}</span>
                 </div>
               </div>
