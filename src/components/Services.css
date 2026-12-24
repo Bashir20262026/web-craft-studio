@@ -19,7 +19,7 @@
 }
 
 .services-head p {
-  color: var(--text-soft);
+  color: #475569;
   line-height: 1.7;
 }
 
@@ -93,7 +93,7 @@
 }
 
 .service-card p {
-  color: var(--text-soft);
+ color: #475569;
   font-size: 0.95rem;
   line-height: 1.7;
 }
