@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://web-craft-studio-nk9g.netlify.app/sitemap.xml
